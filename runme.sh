@@ -25,7 +25,7 @@ log "Факт: $(stat -c 'размер=%s, блоков на диске=%b' file
 log ""
  
 log "--- ШАГ 3: Сжатие файлов A и B ---"
-log "Ожидание: fileB.gz значительно меньше fileA.gz за счёт эффективного сжатия нулей"
+log "Ожидание: fileB.gz и fileA.gz будут меньше оригиналов"
 gzip -c fileA > fileA.gz
 gzip -c fileB > fileB.gz
 log "Факт:"
